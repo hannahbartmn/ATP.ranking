@@ -1,7 +1,7 @@
 Package: ATP.ranking
 Type: Package
 Title: Dataset and Weight Functions for Tennis Analysis
-Version: 0.1.0
+Version: 0.1.1
 Author: Hannah Bartmann
 Maintainer: <hannah.bartmann@tu-dortmund.de>
 Description: This package provides two weight functions for a match importance factor and a time depreciation factor, as well as a dataset containing information to ATP tennis matches.
