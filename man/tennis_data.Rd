@@ -5,7 +5,7 @@
 ATP tennis matches
 }
 \description{
-This dataset provides information for ATP tennis matches from 1968 to May 2024.
+This dataset provides information for ATP tennis matches from 1968 to December 2024.
 }
 \usage{data("tennis_data")}
 \format{
