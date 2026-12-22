@@ -26,6 +26,8 @@ This dataset provides information for ATP tennis matches from 1968 to May 2024.
     \item{\code{[,13] tourney_country}}{character country of the venue of the tournament}
     \item{\code{[,14] tourney_ioc}}{character country IOC code of the venue of the tournament}
     \item{\code{[,15] home_tourney}}{numeric indicating the home advantage of the player or opponent}
+    \item{\code{[,16] H2H}}{overall head-to-head record between player and opponent}
+    \item{\code{[,16] H2H_surface}}{head-to-head record between player and opponent for the surface of the match }
   }
 }
 \details{
@@ -37,10 +39,7 @@ The variable \code{home_tourney} is \code{1}, if the player has the home advanta
 The variable is \code{NA}, if the either the nationality of the player or opponent or the country of the venue of the tournament is unkown.
 }
 \source{
-Kovalchik, S. (2019). deuce: Resources for Analysis of Professional Tennis Data. Last
-viewed: 31-07-2024. url: https://github.com/skoval/deuce.
-
-Sackmann, J. (2024). ATP Tennis Rankings, Results, and Stats. Last viewed: 31-07-2024.
+Sackmann, J. (2024). ATP Tennis Rankings, Results, and Stats. Last viewed: 22-01-2026.
 url: https://github.com/JeffSackmann/tennis_atp.
 }
 
