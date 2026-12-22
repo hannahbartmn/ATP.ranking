@@ -27,7 +27,7 @@ This dataset provides information for ATP tennis matches from 1968 to May 2024.
     \item{\code{[,14] tourney_ioc}}{character country IOC code of the venue of the tournament}
     \item{\code{[,15] home_tourney}}{numeric indicating the home advantage of the player or opponent}
     \item{\code{[,16] H2H}}{overall head-to-head record between player and opponent}
-    \item{\code{[,16] H2H_surface}}{head-to-head record between player and opponent for the surface of the match }
+    \item{\code{[,17] H2H_surface}}{head-to-head record between player and opponent for the surface of the match }
   }
 }
 \details{
