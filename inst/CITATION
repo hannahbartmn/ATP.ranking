@@ -1,0 +1,8 @@
+bibentry(
+  bibtype = "Manual",
+  title = "ATP.ranking: Dataset and Weight Functions for Tennis Analysis",
+  author = "Hannah Bartmann",
+  year = "2026",
+  note = "R package version 0.1.1",
+  url = "https://github.com/hannahbartmn/ATP.ranking",
+)
